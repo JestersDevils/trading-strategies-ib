@@ -1,0 +1,8 @@
+[server]
+# Only reachable from this computer: the app can send orders to your IB paper account.
+address = "localhost"
+port = 8502   # the Alpaca version uses 8501, so both can run at once
+headless = false
+
+[browser]
+gatherUsageStats = false

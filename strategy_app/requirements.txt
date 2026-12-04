@@ -1,0 +1,10 @@
+ib_async>=2.1
+duckdb>=1.1
+numpy>=2.0
+pandas>=2.2
+plotly>=6.0
+streamlit>=1.50
+scikit-learn>=1.5
+# LSTM high/low strategy only
+TA-Lib>=0.6
+torch>=2.5

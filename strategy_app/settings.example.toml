@@ -1,0 +1,29 @@
+# Strategy Lab (Interactive Brokers) settings. This file is git-ignored: it stays on this computer.
+# Edit the values and save. The app picks up the changes within a few seconds.
+#
+# The app connects to TWS or IB Gateway running on this computer. Log in there with your PAPER trading
+# login, then turn on the API: Configure > API > Settings > 'Enable ActiveX and Socket Clients'.
+# The app refuses to place orders on any account that is not a paper account.
+
+[ib]
+# Where TWS / IB Gateway listens. Usually this computer.
+host = "127.0.0.1"
+# Paper trading: TWS 7497, IB Gateway 4002.  (Live 7496 / 4001 are not used: orders need a paper account.)
+port = 7497
+# Any number from 1 to 999 that no other program uses on the same TWS. Training uses this number + 1.
+client_id = 17
+# Your paper account number (starts with DU). Empty = the first account in the login.
+account = ""
+
+[defaults]
+# What the app opens with
+symbol = "SPY"
+# One of: 1 Min, 5 Min, 15 Min, 30 Min, 1 Hour, 4 Hour, 1 Day, 1 Week
+timeframe = "1 Day"
+
+[storage]
+# Keeps downloaded market data in Parquet files (read with DuckDB). Set to false to download every time instead.
+enabled = true
+# Where to keep the files. Empty = strategy_app/market_data
+folder = ""
+

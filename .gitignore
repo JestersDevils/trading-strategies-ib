@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+# Local secrets: Interactive Brokers connection
+strategy_app/settings.toml
+strategy_app/settings*.toml
+!strategy_app/settings.example.toml
+
+# Old price-level LSTM models (22 MB each; recreate with import_lstm.py)
+strategy_app/models/lstm/*_60min.*
+*.part
+
+# Downloaded market data
+strategy_app/market_data/
+
+# Your saved choices for each strategy
+strategy_app/strategy_settings/
